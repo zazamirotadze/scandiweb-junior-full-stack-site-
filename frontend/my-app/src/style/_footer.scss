@@ -1,0 +1,7 @@
+.footer{
+    @include header-footer-common-mixin;
+    border-top: 2px solid $color-gray;
+    bottom: 0;
+    text-align: center;
+    padding: 20px 0px;
+}

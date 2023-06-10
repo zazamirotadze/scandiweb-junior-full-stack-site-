@@ -1,0 +1,16 @@
+.product{
+ border: 2px solid $color-gray; 
+ width: 230px;
+ height: 170px;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ position: relative;
+
+}
+.delete-checkbox{
+   position: absolute;
+   top: 13%;
+   left: 7%;
+}

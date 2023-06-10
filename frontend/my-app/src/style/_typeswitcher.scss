@@ -1,0 +1,15 @@
+.selectedType {
+    background-color: $color-gray;
+}
+.typeSwitcher{
+    width: fit-content;
+    display: flex;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+#productType{
+    @include input-mixin;
+    cursor: pointer;
+}
+

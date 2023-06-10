@@ -1,0 +1,31 @@
+.form{
+    margin-top: 70px;
+    padding: 45px;
+    &__common-properties{
+        width: fit-content;
+        & > div:not(:first-child){
+            margin-top: 10px;
+        }
+        & > div{
+            @include input-label-container-mixin;
+            & > input {
+                @include input-mixin;
+            }
+        }
+    }
+    &__special-attribute{
+        border: 2px solid $color-gray;
+        padding: 10px;
+        width: fit-content;
+        margin-bottom: 10px;
+        & > div:not(:first-child){
+            margin-top: 10px;
+        }
+        & > div{
+            @include input-label-container-mixin;
+            & > input {
+                @include input-mixin;
+            }
+        }
+    }
+}

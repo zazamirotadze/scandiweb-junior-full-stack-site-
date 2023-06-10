@@ -1,0 +1,15 @@
+.productList{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 94%;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    min-width: 270px;
+    @include respond(mini-phone){
+        margin-top: 95px;
+    };
+}

@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+body {
+  overflow-y: overlay;
+}
+
+.selectedType {
+  background-color: gray;
+}
+
+.typeSwitcher {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+#productType {
+  padding: 1px 2px;
+  outline: none;
+  border: 2px solid gray;
+  cursor: pointer;
+}
+
+.removeDefaultLinkStyle {
+  color: inherit;
+  text-decoration: none;
+}
+
+.giveRedColor {
+  width: -moz-fit-content;
+  width: fit-content;
+  color: red;
+}
+
+.productlist {
+  position: relative;
+}
+
+.header {
+  position: fixed;
+  transform: translateX(3%);
+  width: 94%;
+  background-color: white;
+  z-index: 1;
+  max-width: 1316px;
+  display: flex;
+  top: 0;
+  padding: 40px 30px 10px 20px;
+  justify-content: space-between;
+  border-bottom: 2px solid gray;
+}
+.header button:nth-of-type(1) {
+  margin-left: 10px;
+}
+
+.footer {
+  position: fixed;
+  transform: translateX(3%);
+  width: 94%;
+  background-color: white;
+  z-index: 1;
+  max-width: 1316px;
+  border-top: 2px solid gray;
+  bottom: 0;
+  text-align: center;
+  padding: 20px 0px;
+}
+
+.form {
+  margin-top: 70px;
+  padding: 45px;
+}
+.form__common-properties {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.form__common-properties > div:not(:first-child) {
+  margin-top: 10px;
+}
+.form__common-properties > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.form__common-properties > div > input {
+  padding: 1px 2px;
+  outline: none;
+  border: 2px solid gray;
+}
+.form__special-attribute {
+  border: 2px solid gray;
+  padding: 10px;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-bottom: 10px;
+}
+.form__special-attribute > div:not(:first-child) {
+  margin-top: 10px;
+}
+.form__special-attribute > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.form__special-attribute > div > input {
+  padding: 1px 2px;
+  outline: none;
+  border: 2px solid gray;
+}
+
+.product {
+  border: 2px solid gray;
+  width: 230px;
+  height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.delete-checkbox {
+  position: absolute;
+  top: 13%;
+  left: 7%;
+}
+
+.productList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 94%;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  min-width: 270px;
+}
+@media (max-width: 300px) {
+  .productList {
+    margin-top: 95px;
+  }
+}/*# sourceMappingURL=index.css.map */
